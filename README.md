@@ -189,6 +189,6 @@ Possible enhancements for this project:
 
 ## Author
 
-**Srihitha**
+**Nakka Srihitha**
 
 Machine Learning & Data Science Enthusiast
